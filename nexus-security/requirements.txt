@@ -1,0 +1,11 @@
+flask
+flask-socketio
+opencv-python
+ultralytics
+deepface
+numpy
+pillow
+shapely
+eventlet
+python-engineio
+python-socketio

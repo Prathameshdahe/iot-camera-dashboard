@@ -1,0 +1,13 @@
+.venv/
+venv/
+**/__pycache__/
+*.pyc
+*.pt
+*.h5
+*.db
+*.sqlite3
+nexus-security/database/
+nexus-security/data/
+Weapon-Detection-And-Classification-master/
+node_modules/
+.DS_Store
